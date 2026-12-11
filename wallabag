@@ -14,8 +14,8 @@ services:
       - SYMFONY__ENV__DATABASE_PORT=3306
       - SYMFONY__ENV__DATABASE_NAME=wallabag
       - SYMFONY__ENV__DATABASE_USER=wallabag
-      - SYMFONY__ENV__DATABASE_PASSWORD=wallabagpass
-      - SYMFONY__ENV__SECRET=Ut7iWd+xD0K07uvoS3MU00mluIRmctmngEE7TaNVmyAYHY7eX9t9FcQ/oFg9t/Hz
+      - SYMFONY__ENV__DATABASE_PASSWORD=
+      - SYMFONY__ENV__SECRET=
       - SYMFONY__ENV__REDIS_HOST=redis
       - POPULATE_DATABASE=true
     volumes:
