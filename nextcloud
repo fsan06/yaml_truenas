@@ -4,10 +4,10 @@ services:
     container_name: mariadb
     restart: unless-stopped
     environment:
-      MYSQL_ROOT_PASSWORD: Yf83d8$!kwA9zQhS # Contraseña segura
+      MYSQL_ROOT_PASSWORD: # Contraseña segura
       MYSQL_DATABASE: nextcloud
       MYSQL_USER: nextcloud
-      MYSQL_PASSWORD: mNs93!jqpFz*27mR # Contraseña segura
+      MYSQL_PASSWORD:  # Contraseña segura
       TZ: America/Los_Angeles
     volumes:
       - /mnt/NewData/App_Config/mariadb:/var/lib/mysql
@@ -22,7 +22,7 @@ services:
       - PUID=568
       - PGID=568
       - TZ=America/Los_Angeles
-      - MYSQL_PASSWORD=mNs93!jqpFz*27mR
+      - MYSQL_PASSWORD=
       - MYSQL_DATABASE=nextcloud
       - MYSQL_USER=nextcloud
       - MYSQL_HOST=mariadb
