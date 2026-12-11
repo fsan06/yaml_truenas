@@ -31,10 +31,10 @@ services:
     environment:
       - TZ=America/Los_Angeles
       - SLSKD_HTTP_PORT=5030
-      - SLSKD_USERNAME=admin
-      - SLSKD_PASSWORD=admin_password123
-      - SLSKD_SLSK_USERNAME=fsan6
-      - SLSKD_SLSK_PASSWORD=Caldone-promo98!
+      - SLSKD_USERNAME=
+      - SLSKD_PASSWORD=
+      - SLSKD_SLSK_USERNAME=
+      - SLSKD_SLSK_PASSWORD=
       - SLSKD_REMOTE_CONFIGURATION=true
       # Estas 3 variables fuerzan la ruta de descarga por encima del archivo .yml
       - SLSKD_INCOMPLETE_DIR=/downloads/incomplete
